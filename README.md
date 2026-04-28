@@ -20,4 +20,4 @@ This is a simple and interactive Quiz Application built using HTML, CSS, and Jav
 (Coming soon...)
 
 ## 📌 Author
-- Om Patil
+- Om Bhangale
