@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Quiz App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="quiz-card">
+      <p class="eyebrow">First Project</p>
+      <h1>Simple Quiz App</h1>
+      <p class="subtitle">Answer a few quick questions and see your score at the end.</p>
+
+      <div class="status-row">
+        <span id="progress">Question 1 of 5</span>
+        <span id="score">Score: 0</span>
+      </div>
+
+      <div class="question-box">
+        <h2 id="question">Question text</h2>
+        <div id="answer-buttons" class="answer-grid"></div>
+      </div>
+
+      <div class="action-row">
+        <button id="next-btn" class="next-btn">Next Question</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
