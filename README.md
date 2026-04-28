@@ -1,23 +1,20 @@
-# 🎯 Quiz App
-
-This is a simple and interactive Quiz Application built using HTML, CSS, and JavaScript.
-
-## 🚀 Features
-- Multiple-choice questions
-- Instant feedback
-- Score tracking
-- Responsive design
-
-## 🛠️ Tech Stack
-- HTML
-- CSS
-- JavaScript
-
-## 📸 Demo
-(Add screenshot here)
-
 ## 🌐 Live Demo
-(Coming soon...)
+🔗 https://ombhangale.github.io/Quiz-App/
 
-## 📌 Author
-- Om Bhangale
+
+## ✨ Features
+- ❓ Multiple-choice quiz questions
+- ⚡ Instant answer selection
+- 📊 Score tracking
+- 🎨 Simple and clean UI
+- 📱 Responsive design
+
+- ## 📁 Project Structure
+Quiz-App/
+│── 📄 index.html      # Main HTML file
+│── 🎨 style.css       # Styling (UI design)
+│── ⚙️ script.js       # Quiz logic (questions, score, events)
+│── 📝 README.md       # Project documentation
+
+# 🎯 Quiz App  
+🚀 A simple and interactive quiz application built using HTML, CSS, and JavaScript.
