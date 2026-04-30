@@ -10,8 +10,7 @@
 - 📱 Responsive design
 
 - ## 📁 Project Structure
-
-  ```
+```
 Quiz-App/
 │── 📄 index.html      # Main HTML file
 │── 🎨 style.css       # Styling (UI design)
