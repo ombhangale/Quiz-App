@@ -1,6 +1,9 @@
+```
 ## 🌐 Live Demo
+```
+```
 🔗 https://ombhangale.github.io/Quiz-App/
-
+```
 
 ## ✨ Features
 - ❓ Multiple-choice quiz questions
@@ -19,3 +22,6 @@ Quiz-App/
 ```
 # 🎯 Quiz App  
 🚀 A simple and interactive quiz application built using HTML, CSS, and JavaScript.
+       ```
+Author OM BHANGALE
+       ```
