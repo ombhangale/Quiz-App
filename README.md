@@ -1,9 +1,9 @@
 ```
 ## 🌐 Live Demo
 ```
-```
+
 🔗 https://ombhangale.github.io/Quiz-App/
-```
+
 
 ## ✨ Features
 - ❓ Multiple-choice quiz questions
